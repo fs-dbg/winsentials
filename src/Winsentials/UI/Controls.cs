@@ -5,6 +5,7 @@ using System.IO;
 using System.Linq;
 using System.Windows.Forms;
 using Winsentials.Core;
+using System.ComponentModel;
 
 namespace Winsentials.UI;
 
@@ -24,6 +25,7 @@ internal sealed class ToggleSwitch : Control
         Size = new Size(38, 20);
     }
 
+	[DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
     public bool Checked
     {
         get => _checked;
@@ -108,6 +110,7 @@ internal sealed class HotkeyBox : TextBox
     }
 
     /// <summary>The shortcut shown. Setting it never raises <see cref="GestureCommitted"/>.</summary>
+	[DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
     public HotkeyGesture? Gesture
     {
         get => _gesture;
