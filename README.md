@@ -88,6 +88,7 @@ opening it twice just brings the first instance forward.
 - there are no extra threads. everything runs on the ui thread off windows events (`WM_HOTKEY`, one winevent hook, one debounce timer).
 - all errors go to `winsentials.log`.
 - shortcuts need ctrl, alt or win plus a key. conflicts are reported and the old shortcut stays active if a change is rejected.
+- also, one of the first project i tried writing proper comments on (instead of lackluster, confusing comments.)
 
 ## license
 
