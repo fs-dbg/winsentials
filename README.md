@@ -8,6 +8,9 @@ the original was a single python file focused on one idea: hide the windows you 
 
 it's not branded or anything, no particular style. it's just for personal use because, again, windows sucks.
 
+## personal note
+one of the first projects ive written readable comments on, including C# XML DOCUMENTATION!! 
+
 ## utilities
 
 every utility gets the same controls: a master switch, a global shortcut, a run button (only if it makes sense), and its own settings window to configure utility-specific options.
@@ -88,7 +91,6 @@ opening it twice just brings the first instance forward.
 - there are no extra threads. everything runs on the ui thread off windows events (`WM_HOTKEY`, one winevent hook, one debounce timer).
 - all errors go to `winsentials.log`.
 - shortcuts need ctrl, alt or win plus a key. conflicts are reported and the old shortcut stays active if a change is rejected.
-- also, one of the first project i tried writing proper comments on (instead of lackluster, confusing comments.)
 
 ## license
 
